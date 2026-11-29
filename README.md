@@ -1,3 +1,4 @@
+<img width="3007" height="1693" alt="IMG_1347" src="https://github.com/user-attachments/assets/16ad0ed4-2502-4fb3-993e-5abefeba377d" />
 # NaviLink Duo: Cardputer GNSS + Serial Breakout Board, with demo code for an I2C decoder for GNSS/GPS Module + Adafruit Quad Encoder Board
 
 The **NaviLink Duo** is an open-source hardware expansion board and accompanying software demo designed for the M5Stack Cardputer. The board integrates a GNSS/GPS module, has Qwiic ports for external quad-rotary encoder support, and has dual serial breakouts, making it a highly capable tool for amateur radio operators and hardware hackers. 
@@ -64,11 +65,11 @@ The board breaks out two serial ports. The first is the hardware-based UART func
 <img width="576" height="768" alt="NavilinkDuoonZero" src="https://github.com/user-attachments/assets/8349df2d-1a88-494f-a960-97f50e974b97" />
 <img width="1365" height="719" alt="image" src="https://github.com/user-attachments/assets/3cff0b69-59aa-4186-a3b4-589c6dffaad5" />
 <img width="1586" height="346" alt="image" src="https://github.com/user-attachments/assets/7884c335-3934-4214-8883-067479a01315" />
-<img width="1186" height="597" alt="image" src="https://github.com/user-attachments/assets/107d0ee3-682f-455e-824b-1bf3b1757b56" />
 
 <img width="257" height="166" alt="image" src="https://github.com/user-attachments/assets/beeb3691-f4f4-4c6b-ac18-69902f75bce3" />
 <img width="257" height="166" alt="image" src="https://github.com/user-attachments/assets/e29e72d8-9d07-45a4-af5b-e6be3f82235a" />
 <img width="257" height="166" alt="image" src="https://github.com/user-attachments/assets/0a8c6f83-10e0-4ab1-9bcc-06c921e5f44d" />
+<img width="257" height="166" alt="IMG_1347" src="https://github.com/user-attachments/assets/3ef58e0c-2c8b-4d2d-9c95-f74885b43d41" />
 <img width="257" height="166" alt="image" src="https://github.com/user-attachments/assets/464fde28-276e-473c-908e-6a8fbdb58712" />
 <img width="257" height="166" alt="image" src="https://github.com/user-attachments/assets/c8f063fe-1f7c-4893-984d-a29389359c4b" />
 <img width="257" height="166" alt="image" src="https://github.com/user-attachments/assets/5aae297d-fee7-4f1f-9640-137c012a6bea" />
