@@ -14,8 +14,8 @@ The board breaks out two serial ports. The first is the hardware-based UART func
 -   **Architecture Constraint:** The Raspberry Pi used in the Cardputer Zero offers less flexibility for reassigning pins to a second serial port compared to the simpler GPIO Matrix pin redefinitions of the Arduino-based ADV, requiring a dedicated real-time software transceiver on the Zero for Port 2.
 -   **Connectivity:** Features a 14-pin right-angle pin header (H1) for the main interface.
 -   **Expansion:** Includes dedicated 3.3V I2C headers for attaching rotary encoders.
--   **Audio/Serial Jacks:** Equipped with 3.5mm audio jacks and 8-pin MiniDIN jacks.
--   **Radio Integration:** The Mini DIN-8 connectors are specifically wired for Yaesu ACC ports.
+-   **Serial Jacks:** Equipped with 3.5mm TRS jacks and 8-pin MiniDIN jacks, wired in parallel. **NOTE**: All signals MUST be 3.3V, not 5V (TTL) or ±12V (standard RS-232). The user is responsible for implementing level conversion circuitry externally.
+-   **Radio Integration:** The Mini DIN-8 connectors are specifically wired for Yaesu ACC ports. **NOTE**: All signals MUST be 3.3V, not 5V (TTL) or ±12V (standard RS-232). The user is responsible for implementing level conversion circuitry externally.
 -   **Pin Mapping Warning:** Pin numbers for the MiniDIN connectors differ between the Yaesu standard and the physical DIN-802 datasheet normally used for other purposes.
 -   **Power Regulation:** Utilizes an onboard 3.3V LDO regulator (LP2985-33DBVR).
 -   **RTC/Data Backup:** Supports an optional rechargeable lithium-manganese ML1220 backup battery with a 3V maximum. 
