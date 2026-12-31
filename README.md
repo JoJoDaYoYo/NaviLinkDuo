@@ -2,7 +2,7 @@
 
 <img width="576" height="768" alt="NavilinkDuoonZero" src="https://github.com/user-attachments/assets/8349df2d-1a88-494f-a960-97f50e974b97" />
 
-The **NaviLink Duo** is an open-source hardware expansion board and accompanying software demo designed for the M5Stack Cardputer. The board integrates a GNSS/GPS module, has Qwiic ports for external quad-rotary encoder support, and has dual serial breakouts, making it a highly capable tool for amateur radio operators and hardware hackers. 
+The **NaviLink Duo** is an open-source hardware expansion board and accompanying software demo designed for the M5Stack Cardputer ADV and Zero models. The board integrates a GNSS/GPS module, has Qwiic ports for external quad-rotary encoder support, and has dual serial breakouts, making it a highly capable tool for amateur radio operators and hardware hackers. 
 
 The board breaks out two serial ports. The first is the hardware-based UART functionality built into the Cardputer itself. This port is wired to two separate physical ports in parallel (one 3.5mm jack, in parallel with a Mini DIN-8 jack wired to be compatible with Yaesu amateur radio serial ports). The second serial port is wired to the Cardputer's SPI CS (TX) and MISO (RX) pins—driven via the ESP32-S3 hardware GPIO Matrix (`Serial2`) on the Cardputer ADV, and via a crystal-timed real-time software UART transceiver on the Cardputer Zero. This second serial channel is also wired in parallel to 3.5mm and Mini DIN-8 jacks, similar to the primary UART serial port.
 
